@@ -1,0 +1,6 @@
+{
+  "name": "Kerala Blood Network",
+  "description": "A Kerala Blood Donor Network that allows donors to register and anyone to search for blood donors by group and district.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
